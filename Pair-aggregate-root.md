@@ -1,6 +1,7 @@
 ```mermaid
 classDiagram
     class Pair {
+        + int Id
         + BreadingRabbit Female
         + MaleRabbitId Male
         + DateTime when
