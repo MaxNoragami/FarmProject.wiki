@@ -15,6 +15,5 @@ classDiagram
     }
 
     Pair o-- BreadingRabbit
-    Pair o-- MaleRabbit
     Pair ..> SuccesfulImpregnationEvent
 ```
